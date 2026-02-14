@@ -6,8 +6,11 @@ import os
 import requests
 import asyncio
 from collections import defaultdict, deque
+import dotenv
+dotenv.load_dotenv()
 
-TOKEN = 'MTMwNDE3ODE2OTE4MzczMTc1Mw.GSgf5P.hyl9DQABucZx1DEpUhfxjsniiJ6orbwFN13u0E' # bingo bots token
+
+TOKEN = os.getenv("BOT_TOKEN")
 OLLAMA_URL = "http://localhost:11434/api/generate"
 MODEL = "gemma3"
 intents = discord.Intents.default()
