@@ -7,9 +7,8 @@ import requests
 import asyncio
 from collections import defaultdict, deque
 import dotenv
+
 dotenv.load_dotenv()
-
-
 TOKEN = os.getenv("BOT_TOKEN")
 OLLAMA_URL = "http://localhost:11434/api/generate"
 MODEL = "gemma3"
